@@ -79,3 +79,30 @@ li{
     font-size:20px;
 
 }
+#clearBtn{
+
+    background:#ff4444;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    margin-bottom:15px;
+
+    transition:0.3s;
+
+}
+
+#clearBtn:hover{
+
+    background:#cc0000;
+
+}

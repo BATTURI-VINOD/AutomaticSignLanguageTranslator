@@ -1,53 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
     <title>Automatic Sign Language Translator</title>
-    <link rel="manifest" href="manifest.json">
+    <link rel="manifest" href="manifest.json" />
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
 
     <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
-</head>
+  </head>
 
-<body>
+  <body>
+    <div class="container">
+      <h1>🤟 Automatic Sign Language Translator</h1>
 
-<div class="container">
-
-    <h1>🤟 Automatic Sign Language Translator</h1>
-
-    <div class="status">
+      <div class="status">
         Status :
         <span id="status">Connecting...</span>
-    </div>
+      </div>
 
-    <div class="card">
-
+      <!-- Latest Gesture -->
+      <div class="card">
         <h2>Latest Gesture</h2>
 
-        <div id="gesture">
-            Waiting...
-        </div>
+        <div id="gesture">Waiting...</div>
+      </div>
 
-    </div>
-
-    <div class="card">
-
+      <!-- History -->
+      <div class="card">
         <h2>History</h2>
 
-        <ul id="history"></ul>
+        <button id="clearBtn">🗑️ Clear History</button>
 
+        <ul id="history"></ul>
+      </div>
     </div>
 
-</div>
-
-<script src="speech.js"></script>
-<script src="mqtt.js"></script>
-<script src="app.js"></script>
-
-</body>
-
+    <script src="speech.js"></script>
+    <script src="mqtt.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>
