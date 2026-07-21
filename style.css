@@ -1,0 +1,81 @@
+body{
+
+    margin:0;
+    padding:0;
+
+    font-family:Arial;
+
+    background:#f3f5f8;
+
+}
+
+.container{
+
+    width:90%;
+    max-width:700px;
+
+    margin:auto;
+
+    margin-top:30px;
+
+}
+
+h1{
+
+    text-align:center;
+
+}
+
+.card{
+
+    background:white;
+
+    margin-top:20px;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+
+}
+
+.status{
+
+    text-align:center;
+
+    font-size:20px;
+
+}
+
+#status{
+
+    color:orange;
+
+}
+
+#gesture{
+
+    font-size:45px;
+
+    text-align:center;
+
+    color:#0066ff;
+
+    margin-top:20px;
+
+}
+
+ul{
+
+    padding-left:20px;
+
+}
+
+li{
+
+    margin:8px;
+
+    font-size:20px;
+
+}
